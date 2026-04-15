@@ -540,11 +540,16 @@ main .sobre {
 
 /* MEUS DIPROMAS E CURSOS */
 
+.education_content{
+
+}
+
 .resume_gerenico .education_content div {
-    animation: sobeSecao .5s ease-in-out forwards;
+    animation: ladoSecao .7s cubic-bezier(0.35, -0.48, 0.68, -0.06) forwards;
     display: none;
     background-color: #222;
-    padding: 20px;
+    padding: 40px;
+    border-radius: 15px
 }
 
 .resume_gerenico .education_content ul {
