@@ -84,7 +84,6 @@ header .navegacao-primaria li a:hover::after {
 }
 
 .section-div div {
-    margin-top: 120px;
     align-self: start;
     display: grid;
     gap: 30px;
@@ -113,13 +112,26 @@ header .navegacao-primaria li a:hover::after {
 
 .section-div img {
     max-width: 100%;
+    width: 300px; 
+    height: 300px; 
+    object-fit: cover; 
+    border-radius: 5px;
+    box-shadow: 5px 5px 20px red;
+}
+
+.section-div .imagem {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
 }
 
 .digitando::after {
     content: '|';
     margin-left: 5px;
     opacity: 1;
-    animation: pisca .5s infinite;
+    animation: pisca .8s infinite;
 }
 
 @keyframes pisca {
@@ -539,10 +551,6 @@ main .sobre {
 }
 
 /* MEUS DIPROMAS E CURSOS */
-
-.education_content{
-
-}
 
 .resume_gerenico .education_content div {
     animation: ladoSecao .7s cubic-bezier(0.35, -0.48, 0.68, -0.06) forwards;
